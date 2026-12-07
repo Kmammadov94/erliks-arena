@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Erlik's Arena — SadPocket Games</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #f59e0b;
+      --accent-hover: #d97706;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    main {
+      max-width: 680px;
+      width: 100%;
+      background: rgba(30, 41, 59, 0.9);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 28px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+      text-align: center;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+      color: var(--accent);
+    }
+    .subtitle {
+      margin: 0 0 24px;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+    p {
+      line-height: 1.65;
+      color: #e2e8f0;
+      margin: 0 0 20px;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+      margin: 28px 0 24px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: background 0.15s ease;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #0f172a;
+    }
+    .btn-primary:hover {
+      background: var(--accent-hover);
+    }
+    .btn-secondary {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.06);
+    }
+    footer {
+      margin-top: 24px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Erlik's Arena</h1>
+    <div class="subtitle">Official Developer Page &bull; SadPocket Games</div>
+    <p>
+      Step into the steppe arena in a 2D folklore fighting game inspired by Turkic and Azerbaijani mythology.
+      Battle across 12 iconic heroes and monsters, master parries, throws, guard breaks, and unleash Spirit Supers.
+    </p>
+    <p>
+      Conquer the 5-stage Arcade Ladder culminating in Erlik's Underworld, spar in Training Mode, or test your skills
+      against the CPU.
+    </p>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.sadpocketgames.erliksarena" target="_blank" rel="noopener noreferrer">
+        View on Google Play
+      </a>
+      <a class="btn btn-secondary" href="./privacy-policy.html">
+        Privacy Policy
+      </a>
+    </div>
+    <footer>
+      Contact: <a href="mailto:sadpocketgames@gmail.com">sadpocketgames@gmail.com</a>
+      &bull; Package: <code>com.sadpocketgames.erliksarena</code>
+    </footer>
+  </main>
+</body>
+</html>
